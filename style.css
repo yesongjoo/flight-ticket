@@ -1,0 +1,165 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  font-size: 62.5%;
+}
+
+body {
+  font-family: "Noto Sans KR", sans-serif;
+}
+img {
+  width: 100%;
+}
+
+.container {
+  margin: 0 auto;
+  padding: 0 3rem;
+  max-width: 64rem;
+}
+
+/* *********** Header *********** */
+header {
+  padding: 1.2rem 0 1.2rem;
+  background-color: #11172b;
+}
+.logoWrap {
+  display: flex;
+  flex-direction: row;
+  gap: 2rem;
+}
+
+.logoWrap img {
+  width: 2.4rem;
+}
+.logoWrap div {
+  font-size: 2.4rem;
+  font-weight: 400;
+  font-family: Titilllium Web;
+  color: #ffff;
+}
+.logoWrap div span {
+  font-weight: 600;
+}
+
+/* *********** main *********** */
+main {
+  padding: 4rem 0 4rem;
+  background-color: #f8f8f8;
+}
+/* *********** searchInfo *********** */
+.searchInfo {
+  padding: 2.4rem 3.2rem;
+  background-color: #ebeff8;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  border-radius: 0.8rem;
+}
+.searchInfoType {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+}
+
+.searchInfo img {
+  width: 1.2rem;
+}
+.searchInfoType p {
+  font-size: 1.6rem;
+  font-family: Titilllium Web;
+  color: #b3bdd5;
+}
+
+.destination {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: start;
+  font-size: 3.2rem;
+  font-family: Titilllium Web;
+  color: #000000;
+  font-weight: 600;
+  margin-bottom: 2.4rem;
+}
+.date {
+  padding: 0.8rem 2.4rem;
+  background-color: #ffffff;
+  inline-size: max-content;
+  margin-bottom: 1.6rem;
+}
+.aditionalInfo {
+  font-size: 1.2rem;
+  font-family: Titilllium Web;
+  color: #b3bdd5;
+  font-weight: 700;
+}
+
+/* *********** hr *********** */
+.hr {
+  border-bottom: 2px dashed #b6bfd3;
+  /* pading: 2rem 0; */
+  height: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* *********** ticket *********** */
+.ticket {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  justify-content: start;
+  border-radius: 0.8rem;
+  margin-bottom: 2rem;
+}
+.ticketNum {
+  font-size: 1.2rem;
+  font-family: Titilllium Web;
+  color: #16bf97;
+  font-weight: 700;
+  padding: 0.8rem 2.4rem;
+  border-bottom: 1px solid #b6bfd3;
+}
+.flightInfo {
+  padding: 2.6rem 2.4rem 2.4rem;
+}
+.flightTime {
+  display: flex;
+  gap: 1rem;
+  align-items: center;
+  justify-content: start;
+}
+.flightTime img {
+  width: 1rem;
+}
+
+.btns {
+  display: flex;
+  justify-content: end;
+  gap: 2.4rem;
+}
+
+.btns a {
+  display: inline-block;
+  text-decoration: none;
+  font-size: 1.4rem;
+  color: #1a345e;
+  font-weight: 500;
+}
+.flightInfo h4 {
+  font-size: 1.2rem;
+  font-family: Titilllium Web;
+  color: #b3bdd5;
+}
+.flightTime,
+.flightNum {
+  font-size: 1.6rem;
+  color: #1a345e;
+  margin-bottom: 0.4rem;
+}
+.flightTime {
+  font-weight: 700;
+}
